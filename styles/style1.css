@@ -9,7 +9,7 @@ list-style-type: none;
 margin: 0;
 padding: 0;
 width: 300px;
-background-color: bisque;
+background-color: aliceblue;
 
 }
 
@@ -22,12 +22,12 @@ text-decoration: none;
 }
 
 li a:hover {
-background-color: aqua;
-color: deeppink;
+background-color: cornsilk;
+color: gray;
 }
 
 li a.active {
-background-color: aqua;
+background-color: crimson;
 color: aliceblue;
 }
 
