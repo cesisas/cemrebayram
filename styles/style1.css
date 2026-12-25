@@ -1,0 +1,108 @@
+body {
+    background-color: #ffffff;
+    color: #181818;
+    width: 88%;
+    margin: 0 auto;
+}
+
+h1 {
+    border-bottom: 3px solid #181818;
+    padding: 8px 0;
+}
+
+h2 {
+    color: #181818;
+}
+
+p {
+    margin: 8px 0;
+}
+
+a {
+    color: #b52a1c;
+}
+
+table {
+    width: 100%;
+}
+
+td {
+    padding: 6px 12px;
+}
+
+th {
+    background-color: #f4f4f4;
+    padding: 8px 16px;
+}
+
+.menu {
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.menu td {
+    width: 16.66%;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    color: #181818;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+.menu a:hover {
+    background-color: #dedede;
+    color: #181818;
+}
+
+.menu a.active {
+    background-color: #b52a1c;
+    color: #ffffff;
+}
+
+.filmler td {
+    width: 33%;
+}
+
+.filmler img {
+    width: 100%;
+}
+
+.film-bilgi {
+    color: #666666;
+}
+
+.altbilgi {
+    border-bottom: 3px solid #181818;
+    padding: 8px 0;
+}
+
+form {
+    background-color: #f4f4f4;
+    padding: 8px 16px;
+    margin: 8px 0;
+}
+
+input {
+    padding: 8px 16px;
+}
+
+.arama {
+    width: 35%;
+}
+
+
+.harita {
+    width: 100%;
+}
+
+.uyelik td {
+    width: 50%;
+}
+
+.uyelik-alan {
+    width: 80%;
+}
